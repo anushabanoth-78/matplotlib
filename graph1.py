@@ -4,6 +4,4 @@ y=[2,4,6,8,10,12]
 plt.title("first graph")
 plt.xlabel("X-axis")
 plt.ylabel("Yaxis")
-
-
 plt.show()
